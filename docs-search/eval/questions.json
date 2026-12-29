@@ -1,0 +1,58 @@
+{
+  "tuning": {
+    "answerable": [
+      {"question": "What time do guests have to leave their room on the last day?", "source": "hotel-handbook.md", "evidence": "empty by 11:00"},
+      {"question": "How much money can a receptionist give back to a guest without a manager?", "source": "hotel-handbook.md", "evidence": "refund up to 75 crowns"},
+      {"question": "Can a guest bring a big dog?", "source": "hotel-handbook.md", "evidence": "Dogs under 20 kilos"},
+      {"question": "What do I do with an umbrella somebody forgot in the lobby?", "source": "hotel-handbook.md", "evidence": "labelled bag"},
+      {"question": "How are gratuities divided between staff?", "source": "hotel-handbook.md", "evidence": "shared equally"},
+      {"question": "Does the hotel pay for my work shoes?", "source": "hotel-handbook.md", "evidence": "40 crowns a year"},
+      {"question": "How many vacation days do I get each year?", "source": "leave-policy.md", "evidence": "24 days of paid holiday"},
+      {"question": "What happens to holiday I have not used by the end of the year?", "source": "leave-policy.md", "evidence": "up to six unused days"},
+      {"question": "When do I need a doctor's note for being off sick?", "source": "leave-policy.md", "evidence": "From the sixth day"},
+      {"question": "How long can a father stay home after his baby is born?", "source": "leave-policy.md", "evidence": "four weeks on full pay"},
+      {"question": "Can I take two weeks off in August?", "source": "leave-policy.md", "evidence": "more than five working days in a row"},
+      {"question": "My account is locked, how do I get back in?", "source": "it-guide.txt", "evidence": "locked for 30 minutes"},
+      {"question": "Which Wi-Fi should I use for my own phone?", "source": "it-guide.txt", "evidence": "TEACUP-GUEST"},
+      {"question": "I clicked a link in a strange email, what now?", "source": "it-guide.txt", "evidence": "already clicked"},
+      {"question": "How do I take bookings when the computer system is down?", "source": "it-guide.txt", "evidence": "red folder"},
+      {"question": "How cold should the fridge be?", "source": "kitchen-and-fire-safety.pdf", "evidence": "between 1 and 4 degrees"},
+      {"question": "Where do we gather after an evacuation?", "source": "kitchen-and-fire-safety.pdf", "evidence": "bandstand"},
+      {"question": "How do I put out a pan of burning oil?", "source": "kitchen-and-fire-safety.pdf", "evidence": "fire blanket"}
+    ],
+    "unanswerable": [
+      {"question": "Which dentist does the staff health insurance cover?", "kind": "near"},
+      {"question": "How much does a night in a sea view room cost?", "kind": "near"},
+      {"question": "What is the hourly wage for housekeeping staff?", "kind": "near"},
+      {"question": "Where can guests park their car?", "kind": "near"},
+      {"question": "What are the opening hours of the swimming pool?", "kind": "near"},
+      {"question": "How do I set up my email signature?", "kind": "near"},
+      {"question": "What is the capital of Mongolia?", "kind": "far"},
+      {"question": "How do I train a neural network on images?", "kind": "far"},
+      {"question": "Who won the football world cup in 1998?", "kind": "far"},
+      {"question": "What is the best way to prune an apple tree?", "kind": "far"},
+      {"question": "How far is Jupiter from the sun?", "kind": "far"},
+      {"question": "Can you explain how compound interest works?", "kind": "far"}
+    ]
+  },
+  "held_out": {
+    "answerable": [
+      {"question": "Until when is breakfast available on a Sunday?", "source": "hotel-handbook.md", "evidence": "until 11:00 on Sundays"},
+      {"question": "What does it cost a guest to cancel the day before arriving?", "source": "hotel-handbook.md", "evidence": "we charge the first night"},
+      {"question": "How soon must we answer an unhappy guest?", "source": "hotel-handbook.md", "evidence": "reply within 24 hours"},
+      {"question": "My grandmother died, how much time off can I have?", "source": "leave-policy.md", "evidence": "two paid days for other relatives"},
+      {"question": "Can I get time off to sit an exam?", "source": "leave-policy.md", "evidence": "four paid days a year for an exam"},
+      {"question": "What are the rules for choosing a password?", "source": "it-guide.txt", "evidence": "at least 14 characters"},
+      {"question": "Someone stole my work laptop, what should I do?", "source": "it-guide.txt", "evidence": "within one hour"},
+      {"question": "On which day is the fire alarm tested?", "source": "kitchen-and-fire-safety.pdf", "evidence": "every Wednesday at 10:15"}
+    ],
+    "unanswerable": [
+      {"question": "Is there a gym in the hotel?", "kind": "near"},
+      {"question": "How do I ask for a pay rise?", "kind": "near"},
+      {"question": "Which bus goes from the hotel to the airport?", "kind": "near"},
+      {"question": "What wine goes with the fish on the dinner menu?", "kind": "near"},
+      {"question": "When was the Eiffel Tower built?", "kind": "far"},
+      {"question": "How do I change the oil in a motorbike?", "kind": "far"}
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+THE PELICAN AND TEACUP HOTEL
+IT GUIDE FOR STAFF
+
+This guide describes the computers of a fictional hotel. None of the addresses or numbers below are real.
+
+GETTING HELP
+
+The IT desk is Oswin and Marguerite, in the small office next to the laundry. Call extension 414 from 08:00 to 18:00 on weekdays. Outside those hours, call only if the booking system or the card machines are down. The night number is printed on the back of the front desk keyboard.
+
+PASSWORDS AND SIGNING IN
+
+Your password must have at least 14 characters. Three or four random words work well. You do not have to change it on a schedule, only if you think somebody else knows it. Never share it, not even with the IT desk.
+
+After five wrong attempts your account is locked for 30 minutes. To unlock it sooner, visit the IT desk in person with your name badge. We do not reset passwords over the phone.
+
+You also need a six digit code from the authenticator app on your phone. If you change phones, come and see us before you wipe the old one.
+
+WIRELESS NETWORKS
+
+There are two networks. TEACUP-GUEST is for guests and for your own phone. Its password changes every Monday and is printed on the card at the front desk. TEACUP-STAFF is only for hotel devices, which connect by themselves. Do not connect a personal laptop to it.
+
+WORKING FROM HOME
+
+Office staff can work from home on a hotel laptop. Start the Lighthouse VPN before you open any hotel system. The set-up steps are at https://intranet.pelican-teacup.example/vpn and take about ten minutes. The VPN disconnects after twelve hours, so sign in again each morning.
+
+SUSPICIOUS EMAIL
+
+Do not click links in a message that surprises you. Forward it to phish@pelican-teacup.example and then delete it. If you already clicked, or typed your password, call extension 414 at once. Nobody gets in trouble for reporting a mistake quickly.
+
+BOOKING SYSTEM
+
+Bookings live in a program called Driftwood. If it stops working, use the paper forms in the red folder under the front desk and type them in later. Driftwood is backed up every night at 02:30 and is slow for about fifteen minutes while that runs.
+
+PRINTERS
+
+The main printer is on the first floor, by the linen store. Hold your name badge against the reader to release your pages. Jobs that nobody collects are deleted after four hours. Spare toner is in the cupboard above the printer.
+
+LOST OR STOLEN DEVICES
+
+Report a missing laptop, tablet or phone within one hour, at any time of day, on the night number. We can erase the device from a distance, but only if it is reported before the battery runs out.
+
+NEW EQUIPMENT
+
+Ask your department head first. They send the request to the IT desk. A standard laptop takes about two weeks to arrive. Laptops are replaced every four years.

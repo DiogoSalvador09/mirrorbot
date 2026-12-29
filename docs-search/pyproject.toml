@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docs-search-mcp"
+version = "0.1.0"
+description = "Semantic search over a folder of documents, exposed as an MCP server."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Diogo Salvador" }]
+dependencies = [
+    "mcp>=2.4,<3",
+    "fastembed>=0.10,<0.11",
+    "numpy>=2.0",
+    "pypdf>=7.0,<8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9", "fpdf2>=2.8"]
+
+[project.scripts]
+docs-search = "docs_search_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
